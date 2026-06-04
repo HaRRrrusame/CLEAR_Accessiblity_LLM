@@ -1,0 +1,13 @@
+Violation Type: Text contrast
+SC: 1.4.3 Contrast (Minimum) (Level AA) - Risk: High
+Representative Instance Bounds: [66, 921, 524, 952]
+Number of Grouped Instances: 4
+All Grouped Bounds: [66, 921, 524, 952]; [590, 921, 1048, 952]; [66, 1658, 524, 1689]; [590, 1658, 1048, 1689]
+Unresolved Grouped Instances: 0
+Representative Key/Raw: com.contextlogic.wish:id/top_text_view
+Representative ID Occurrence in Log: 1
+Requirement: The visual presentation of text and images of text has a contrast ratio of at least 4.5:1.
+Legal Statute: Accessible Canada Regulations (SOR/2021-241)[cite: 11]
+Description:
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 4.03. This ratio is based on an estimated foreground color of #6B828F and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater.

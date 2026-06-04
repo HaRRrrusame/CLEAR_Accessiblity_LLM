@@ -1,0 +1,14 @@
+Violation Type: Touch target
+Representative Instance Bounds: [838, 143, 954, 269]
+Number of Grouped Instances: 2
+All Grouped Bounds: [838, 143, 954, 269]; [42, 1793, 953, 1862]
+SC: N/A Platform Guidelines (Level Platform)
+
+1. Physical Barrier:
+The target element has a width of 44dp, which is below the recommended size of 48dp. Zhang, who experiences resting tremors and difficulty with fine motor control, may find it challenging to accurately tap on this smaller target, leading to potential mis-taps. This physical barrier applies equally to the other 1 grouped instance on this screen.
+
+2. Functional Blockage:
+On the property listing screen, Zhang is attempting to select the "Save this property to a list for later" button. Due to his hand tremors and the small touch target, his tap frequently lands outside the intended area, causing the action to not be registered. As a result, he cannot reliably save properties for future reference.
+
+3. UX and Platform Guideline Concerns (Non-Legal):
+While the element successfully meets the strictest WCAG 2.1 Level AAA requirements (44x44 CSS pixels), it fails to meet Android's Material Design accessibility guidelines, which recommend a minimum touch target size of 48x48dp. This platform-specific usability issue can lead to frequent mis-taps and user frustration for individuals with motor impairments. Ignoring platform-specific guidelines poses a business risk, potentially resulting in negative app reviews and decreased user engagement.

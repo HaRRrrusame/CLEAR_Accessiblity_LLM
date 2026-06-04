@@ -1,0 +1,14 @@
+Violation Type: Touch target
+Representative Instance Bounds: [54, 211, 169, 337]
+Number of Grouped Instances: 1
+All Grouped Bounds: [54, 211, 169, 337]
+SC: N/A Platform Guidelines (Level Platform)
+
+1. Physical Barrier:
+The target element is a clickable button with a width of 44dp, which is smaller than the recommended size. Zhang, who experiences resting tremors and difficulty with fine motor control, may find it challenging to accurately tap the button, often missing the intended target. This physical barrier applies equally to the other 0 grouped instances on this screen.
+
+2. Functional Blockage:
+On the navigation screen, Zhang is attempting to select the "Navigate up" button to return to the previous page. Due to his hand tremors and the small touch target, his tap frequently lands outside the intended area, causing the button not to activate. As a result, he cannot reliably navigate back to the previous screen.
+
+3. UX and Platform Guideline Concerns (Non-Legal):
+While the element successfully meets the strictest WCAG 2.1 Level AAA requirements (44x44 CSS pixels), it fails to meet Android's Material Design accessibility guidelines, which recommend a minimum touch target size of 48x48dp. This platform-specific usability issue can lead to frequent mis-taps and user frustration for individuals with motor impairments. Ignoring platform-specific guidelines poses a business risk, potentially resulting in negative app reviews and decreased user engagement.

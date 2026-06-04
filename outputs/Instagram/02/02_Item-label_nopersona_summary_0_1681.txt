@@ -1,0 +1,1 @@
+The accessibility violation is that the image in the app does not have a label or description that can be read by screen readers. This makes it inaccessible to users who rely on screen readers to understand visual content.

@@ -1,0 +1,14 @@
+Violation Type: Text contrast  
+Representative Instance Bounds: [142, 177, 1012, 233]  
+Number of Grouped Instances: 2  
+All Grouped Bounds: [142, 177, 1012, 233]; [71, 2287, 146, 2322]  
+SC: 1.4.3 Contrast (Minimum) (Level AA)  
+
+1. Physical Barrier:  
+The text "Search on Wish" has a contrast ratio of 2.14 against its background, which is below the required 4.5:1. Keiko, who has cataracts, finds it difficult to distinguish the text from the background due to her cloudy vision, making it hard to read. This physical barrier applies equally to the other 1 grouped instance on this screen.
+
+2. Functional Blockage:  
+On the search screen, Keiko is attempting to read the "Search on Wish" text to initiate a search. Due to the low contrast, she is unable to clearly see the text, leading to confusion about the search functionality. As a result, she cannot effectively use the search feature to find products.
+
+3. Legal/Compliance Concerns (Japan and International):  
+The functional failure described in stage 2 violates WCAG 2.1 SC 1.4.3 (Level AA), "failing to meet the globally recognized standard for legal compliance." Under Japan's Act on the Elimination of Discrimination against Persons with Disabilities, creating accessible environments is an obligation to make efforts, and ignoring this violation may prevent the prompt fulfillment of the legal duty to provide "reasonable accommodation" when requested, escalating into legal risks and disputes. Internationally, because the Accessible Canada Regulations (SOR/2021-241) mandate compliance with accessibility standards, this WCAG failure is legally actionable and carries severe penalties like maximum penalties for repeated, very serious violations reaching $250,000 for large regulated entities and $125,000 for small businesses.

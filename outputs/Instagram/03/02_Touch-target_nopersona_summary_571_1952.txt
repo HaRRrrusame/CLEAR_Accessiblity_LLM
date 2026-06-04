@@ -1,0 +1,1 @@
+The "Follow" button in the app is currently 43dp in height, which is smaller than the recommended minimum touch target size of 48dp. To improve accessibility, consider increasing the button's height to at least 48dp to make it easier for users to interact with.

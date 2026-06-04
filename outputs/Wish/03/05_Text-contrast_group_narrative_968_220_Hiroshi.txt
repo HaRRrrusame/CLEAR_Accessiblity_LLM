@@ -1,0 +1,14 @@
+Violation Type: Text contrast
+Representative Instance Bounds: [968, 220, 1048, 255]
+Number of Grouped Instances: 5
+All Grouped Bounds: [968, 220, 1048, 255]; [717, 1665, 854, 1707]; [0, 420, 579, 583]; [42, 1665, 706, 1707]; [176, 2229, 983, 2278]
+SC: 1.4.3 Contrast (Minimum) (Level AA)
+
+[1. Physical Barrier]
+The target element's text contrast ratio is 2.94, with a foreground color of #FFFFFF and a background color of #2EAA77. Hiroshi, with reduced contrast sensitivity due to glaucoma, perceives the text as blending into the background, making it difficult to read. This physical barrier applies equally to the other 4 grouped instances on this screen.
+
+[2. Functional Blockage]
+On the main screen, Hiroshi is attempting to read the "Search" label to initiate a search function. Due to the low contrast, he cannot distinguish the text clearly, leading to confusion about the button's purpose. As a result, he is unable to perform the search task effectively.
+
+[3. Legal/Compliance Concerns (Japan and International)]
+The functional failure described in stage 2 violates WCAG 2.1 SC 1.4.3 (Level AA), "failing to meet the globally recognized standard for legal compliance." Under Japan's Act on the Elimination of Discrimination against Persons with Disabilities, creating accessible environments is an obligation to make efforts, and ignoring this violation may prevent the prompt fulfillment of the legal duty to provide "reasonable accommodation" when requested, escalating into legal risks and disputes. Internationally, because the Accessible Canada Regulations (SOR/2021-241) mandate compliance with accessibility standards, this WCAG failure is legally actionable and carries severe penalties like maximum penalties for repeated, very serious violations reaching $250,000 for large regulated entities and $125,000 for small businesses.

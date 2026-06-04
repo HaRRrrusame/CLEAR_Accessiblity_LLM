@@ -1,0 +1,11 @@
+Violation Type: Touch target
+SC: 2.5.5 Target Size (Enhanced) (Level AAA) - Risk: Medium
+Representative Instance Bounds: [396, 2200, 684, 2295]
+Number of Grouped Instances: 1
+All Grouped Bounds: [396, 2200, 684, 2295]
+Unresolved Grouped Instances: 0
+Representative Key/Raw: [396,2200][684,2295]
+Requirement: The size of the target for pointer inputs is at least 44 by 44 CSS pixels.
+Description:
+Consider making this clickable item larger.
+This item's height is 36dp. Consider making the height of this touch target 48dp or larger.

@@ -1,0 +1,14 @@
+Violation Type: Touch target
+Representative Instance Bounds: [897, 621, 1038, 672]
+Number of Grouped Instances: 6
+All Grouped Bounds: [897, 621, 1038, 672]; [601, 705, 675, 779]; [128, 1464, 774, 1535]; [774, 1490, 965, 1574]; [69, 1306, 643, 1390]; [387, 177, 671, 279]
+SC: 2.5.8 Target Size (Minimum) (Level AA)
+
+1. Physical Barrier:
+The 'See all' button has a height of 19dp, which is below the recommended minimum size of 48dp for touch targets. Zhang's resting tremors and difficulty with fine motor control make it challenging for him to accurately tap such a small target, often resulting in missed interactions. This physical barrier applies equally to the other 5 grouped instances on this screen.
+
+2. Functional Blockage:
+On the app interface, Zhang is attempting to select the 'See all' button to view additional content. Due to the small size of the touch target and his motor control difficulties, his taps frequently miss the button, leading to no action being taken. As a result, he cannot access the additional content he intends to view.
+
+3. Legal/Compliance Concerns (Japan and International):
+The functional failure described in stage 2 violates WCAG 2.1 SC 2.5.8 (Level AA), "failing to meet the globally recognized standard for legal compliance." Under Japan's Act on the Elimination of Discrimination against Persons with Disabilities, creating accessible environments is an obligation to make efforts, and ignoring this violation may prevent the prompt fulfillment of the legal duty to provide "reasonable accommodation" when requested, escalating into legal risks and disputes. Internationally, because the Accessible Canada Regulations (SOR/2021-241) mandate compliance with accessibility standards, this WCAG failure is legally actionable and carries severe penalties like fines ranging from $1,000 for a first minor violation up to $250,000 for a fourth or subsequent very serious violation.

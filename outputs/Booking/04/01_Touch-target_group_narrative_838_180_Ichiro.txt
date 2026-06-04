@@ -1,0 +1,14 @@
+Violation Type: Touch target
+Representative Instance Bounds: [838, 180, 954, 306]
+Number of Grouped Instances: 1
+All Grouped Bounds: [838, 180, 954, 306]
+SC: N/A Platform Guidelines (Level Platform)
+
+1. Physical Barrier:
+The target element has a width of 44dp, which is smaller than the recommended size of 48dp. Ichiro, due to his involuntary movements causing touch deviations of approximately 40px, may frequently miss the intended touch target. This physical barrier applies equally to the other 0 grouped instances on this screen.
+
+2. Functional Blockage:
+On the current screen, Ichiro is attempting to interact with a clickable item to perform a specific action. Due to the small touch target size and his motor constraints, his touch often lands outside the intended area, leading to no action being triggered. As a result, he cannot successfully complete the intended interaction.
+
+3. UX and Platform Guideline Concerns (Non-Legal):
+While the element successfully meets the strictest WCAG 2.1 Level AAA requirements (44x44 CSS pixels), it fails to meet Android's Material Design accessibility guidelines, which recommend a minimum touch target size of 48x48dp. This platform-specific usability issue can lead to frequent mis-taps and user frustration for individuals with motor impairments. Ignoring platform-specific guidelines poses a business risk, potentially resulting in negative app reviews and decreased user engagement.
