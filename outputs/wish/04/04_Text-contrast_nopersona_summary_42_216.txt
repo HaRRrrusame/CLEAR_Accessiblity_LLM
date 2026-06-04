@@ -1,0 +1,1 @@
+The text in the image has a low contrast ratio of 2.31 between the foreground color (#2FB7EC) and the background color (#FFFFFF). This makes it difficult to read for users with visual impairments. It is recommended to increase the contrast ratio to at least 3.00 to improve accessibility.

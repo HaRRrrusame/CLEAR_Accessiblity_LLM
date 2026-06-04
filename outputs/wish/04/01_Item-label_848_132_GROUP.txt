@@ -1,0 +1,12 @@
+Violation Type: Item label
+SC: 1.1.1 Non-text Content (Level A) - Risk: Critical
+Representative Instance Bounds: [848, 132, 1080, 447]
+Number of Grouped Instances: 1
+All Grouped Bounds: [848, 132, 1080, 447]
+Unresolved Grouped Instances: 0
+Representative Key/Raw: com.contextlogic.wish:id/menu_setting_container
+Representative ID Occurrence in Log: 1
+Requirement: All non-text content that is presented to the user has a text alternative that serves the equivalent purpose.
+Legal Statute: Ireland: S.I. No. 636 of 2023 (Accessibility Requirements of Products and Services)
+Description:
+This item may not have a label readable by screen readers.

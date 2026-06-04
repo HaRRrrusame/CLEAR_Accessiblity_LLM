@@ -1,0 +1,125 @@
+The following is a list of opportunities to improve the accessibility of Wish. Each item corresponds to an outlined area on the attached screenshot.
+
+Item label
+[0,606][1080,1051]
+This item may not have a label readable by screen readers.
+
+Item label
+com.contextlogic.wish:id/cart_icon_view
+This item may not have a label readable by screen readers.
+
+Touch target
+com.contextlogic.wish:id/homepage_toolbar
+Consider making this clickable item larger.
+This item's height is 40dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+[0,310][257,364]
+Consider making this clickable item larger.
+This item's height is 21dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+[257,310][568,364]
+Consider making this clickable item larger.
+This item's height is 21dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+[568,310][895,364]
+Consider making this clickable item larger.
+This item's height is 21dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+com.contextlogic.wish:id/cta_text_button
+Consider making this clickable item larger.
+This item's height is 22dp. Consider making the height of this touch target 48dp or larger.
+
+Image contrast
+com.contextlogic.wish:id/homepage_v2_logo
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 2.14. This ratio is based on an estimated foreground color of #98ABB6 and an estimated background color of #EFF4F6. Consider increasing this ratio to 3.00 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Image contrast
+com.contextlogic.wish:id/icon
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.56. This ratio is based on an estimated foreground color of #FFFFFF and an estimated background color of #FFC72C. Consider increasing this ratio to 3.00 or greater.
+
+Image contrast
+com.contextlogic.wish:id/bottom_nav_dest_icon
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 2.31. This ratio is based on an estimated foreground color of #2FB7EC and an estimated background color of #FFFFFF. Consider increasing this ratio to 3.00 or greater.
+
+Text contrast
+[142,177][1012,233]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.14. This ratio is based on an estimated foreground color of #98ABB6 and an estimated background color of #EFF4F6. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+com.contextlogic.wish:id/bottom_nav_dest_text
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.31. This ratio is based on an estimated foreground color of #2FB7EC and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Touch target
+com.contextlogic.wish:id/cart_icon_view
+Consider making this clickable item larger.
+This item's size is 21dp x 29dp. Consider making this touch target 48dp wide and 48dp high or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+com.contextlogic.wish:id/live_cart_rotating_text_view
+Consider making this clickable item larger.
+This item's height is 17dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Unsupported item type
+com.contextlogic.wish:id/drawer_activity_drawer_layout
+This item's type may not be supported.
+This item's type L1.a may not be resolvable by accessibility services. Consider using a type defined by the Android SDK.
+
+Text Scaling
+com.contextlogic.wish:id/homepage_toolbar
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+[32,1154][400,1606]
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+[422,1154][790,1606]
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+[812,1154][1080,1606]
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.contextlogic.wish:id/header
+This ViewGroup has a fixed width and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+[42,1937][474,2190]
+This ViewGroup has a fixed width and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+[494,1937][926,2190]
+This ViewGroup has a fixed width and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+[946,1937][1080,2190]
+This ViewGroup has a fixed width and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.contextlogic.wish:id/live_cart_container
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+com.contextlogic.wish:id/bottom_nav_container
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+

@@ -1,0 +1,14 @@
+Violation Type: Touch target
+Representative Instance Bounds: [317, 1808, 763, 1903]
+Number of Grouped Instances: 5
+All Grouped Bounds: [317, 1808, 763, 1903]; [317, 1935, 763, 2030]; [158, 166, 807, 266]; [964, 337, 1027, 400]; [972, 1104, 1035, 1167]
+SC: 2.5.5 Target Size (Enhanced) (Level AAA)
+
+1. Physical Barrier:
+The 'Add participants' button has a height of 36dp, which is below the recommended 44 by 44 CSS pixels for touch targets. Ichiro's involuntary movements cause his touch to deviate by approximately 40px, often resulting in his tap landing outside the intended area. This physical barrier applies equally to the other 4 grouped instances on this screen.
+
+2. Functional Blockage:
+On the participant addition screen, Ichiro is attempting to select the 'Add participants' button to invite others to a meeting. Due to the small touch target and his physical constraints, his tap frequently misses the button, leading to no action being taken. As a result, Ichiro cannot successfully add participants to the meeting.
+
+3. Legal/Compliance Concerns (Potential Litigation Risk):
+The functional failure described in stage 2 violates WCAG 2.1 SC 2.5.5 (Level AAA), falling short of the recommended best practices for accessibility. While not a direct violation, ignoring this enhanced standard contradicts the proactive environmental improvement expected under Japan's Act, making it harder to fulfill the legal duty of providing "reasonable accommodation" when requested. Internationally, accessibility lawsuits increasingly target elements failing to meet recommended best practices, creating an ongoing legal vulnerability even if basic compliance is met.

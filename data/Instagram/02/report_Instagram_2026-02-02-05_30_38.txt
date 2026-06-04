@@ -1,0 +1,140 @@
+The following is a list of opportunities to improve the accessibility of Instagram. Each item corresponds to an outlined area on the attached screenshot.
+
+Clickable items
+com.instagram.android:id/grid_card_layout_container
+Multiple clickable items share this location on the screen.
+This clickable item has the same on-screen location ([0,1681][537,2337]) as 2 other item(s) with those properties. Conflicting element(s): View com.instagram.android:id/layout_container, View com.instagram.android:id/image_preview.
+
+Clickable items
+com.instagram.android:id/action_bar_new_title_container
+Multiple clickable items share this location on the screen.
+This clickable item has the same on-screen location ([0,132][147,279]) as 1 other item(s) with those properties. Conflicting element(s): View com.instagram.android:id/action_bar_button_back.
+
+Clickable items
+com.instagram.android:id/grid_card_layout_container
+Multiple clickable items share this location on the screen.
+This clickable item has the same on-screen location ([543,1681][1080,2337]) as 2 other item(s) with those properties. Conflicting element(s): View com.instagram.android:id/layout_container, View com.instagram.android:id/image_preview.
+
+Item label
+com.instagram.android:id/image_preview
+This item may not have a label readable by screen readers.
+
+Item label
+com.instagram.android:id/image_preview
+This item may not have a label readable by screen readers.
+
+Touch target
+[216,279][432,395]
+Consider making this clickable item larger.
+This item's height is 44dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+[432,279][648,395]
+Consider making this clickable item larger.
+This item's height is 44dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+[648,279][864,395]
+Consider making this clickable item larger.
+This item's height is 44dp. Consider making the height of this touch target 48dp or larger.
+
+Item descriptions
+com.instagram.android:id/row_search_avatar_with_ring
+Multiple items have the same description.
+This clickable item's speakable text: "Open story" is identical to that of 3 other item(s).
+
+Text contrast
+com.instagram.android:id/row_search_user_fullname
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/row_search_user_secondary_subtitle
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/row_search_user_fullname
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/row_search_user_fullname
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/row_search_user_fullname
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/row_search_user_secondary_subtitle
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/row_search_user_fullname
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.85. This ratio is based on an estimated foreground color of #999999 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+com.instagram.android:id/preview_clip_play_count
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.10. This ratio is based on an estimated foreground color of #1D181C and an estimated background color of #130D11. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast. This item may be only partially visible within a scrollable container.
+
+Text contrast
+com.instagram.android:id/preview_clip_play_count
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 4.41. This ratio is based on an estimated foreground color of #5C8191 and an estimated background color of #0D141D. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast. This item may be only partially visible within a scrollable container.
+
+Touch target
+com.instagram.android:id/action_bar_search_edit_text
+Consider making this clickable item larger.
+This item's height is 35dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Text Scaling
+com.instagram.android:id/search_section_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/row_search_user_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/row_search_user_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/row_search_user_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/row_search_user_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/row_search_user_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/search_section_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/grid_card_layout_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Text Scaling
+com.instagram.android:id/grid_card_layout_container
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+

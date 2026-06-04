@@ -1,0 +1,14 @@
+Violation Type: Item label  
+Representative Instance Bounds: [42, 670, 537, 1068]  
+Number of Grouped Instances: 4  
+All Grouped Bounds: [42, 670, 537, 1068]; [542, 670, 1038, 1068]; [42, 1073, 370, 1434]; [375, 1073, 704, 1434]  
+SC: 1.1.1 Non-text Content (Level A)  
+
+1. Physical Barrier:  
+The target element is an interactive view with no text or content description, making it unreadable by screen readers. Mika, who uses large text and sometimes TalkBack, struggles to identify unlabeled icons, resulting in the screen reader announcing nothing. This physical barrier applies equally to the other 3 grouped instances on this screen.
+
+2. Functional Blockage:  
+On the interface, Mika is attempting to identify and select an interactive element to proceed with her task. Due to the lack of a label, her use of TalkBack results in no feedback, causing her to miss the intended control. Consequently, Mika cannot confidently interact with the necessary elements to complete her task.
+
+3. Legal/Compliance Concerns (Japan and International):  
+The functional failure described in stage 2 violates WCAG 2.1 SC 1.1.1 (Level A), "failing to meet even the minimum baseline requirement for accessibility." Under Japan's Act on the Elimination of Discrimination against Persons with Disabilities, creating accessible environments is an obligation to make efforts, and ignoring this violation may prevent the prompt fulfillment of the legal duty to provide "reasonable accommodation" when requested, escalating into legal risks and disputes. Internationally, because the Ireland: S.I. No. 636 of 2023 (Accessibility Requirements of Products and Services) mandates compliance with accessibility standards, this WCAG failure is legally actionable and carries severe penalties like a fine not exceeding €60,000 or imprisonment for a term not exceeding 18 months, or both.

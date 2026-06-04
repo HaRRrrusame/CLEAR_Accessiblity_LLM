@@ -1,0 +1,17 @@
+{
+  "Touch target": {
+    "statute_name": "Accessible Canada Regulations (SOR/2021-241)",
+    "content": "Federal public sector entities and other regulated entities must ensure that their web pages, mobile applications, and non-web documents conform, to the extent feasible, to the applicable requirements of the ICT Standard (CAN/ASC - EN 301 549)[cite: 11].",
+    "penalties": "Violations are subject to Administrative Monetary Penalties, which are classified as minor, serious, or very serious[cite: 11]. For regulated entities other than small businesses, penalties range from $1,000 for a first minor violation up to $250,000 for a fourth or subsequent very serious violation[cite: 11]. For small businesses, penalties range from $500 up to $125,000[cite: 11]."
+  },
+  "Item label": {
+    "statute_name": "Ireland: S.I. No. 636 of 2023 (Accessibility Requirements of Products and Services)",
+    "content": "These Irish Regulations govern the accessibility of covered products and services. Within Ireland, economic operators have strict legal obligations to ensure full compliance with these specified accessibility requirements.",
+    "penalties": "Under Irish law, offenders are liable on summary conviction to a class A fine or to imprisonment for a term not exceeding 6 months, or both. On conviction on indictment, the penalty is a fine not exceeding €60,000 or imprisonment for a term not exceeding 18 months, or both. Liability extends to corporate directors, managers, and officers for wilful neglect."
+  },
+  "Text contrast": {
+    "statute_name": "Accessible Canada Regulations (SOR/2021-241)[cite: 11]",
+    "content": "Regulated entities are required to publish accessibility plans, descriptions of feedback processes, and progress reports[cite: 11]. To the extent that conformity with the ICT Standard is not feasible, entities must take other reasonable measures to remove barriers, including establishing alternative means for accessing key information or performing tasks[cite: 11].",
+    "penalties": "Penalty amounts are determined using a formula that includes a gravity value, taking into account the degree of negligence, the harm caused or potential harm, and efforts made to mitigate negative effects[cite: 11]. Maximum penalties for repeated, very serious violations reach $250,000 for large regulated entities and $125,000 for small businesses[cite: 11]."
+  }
+}

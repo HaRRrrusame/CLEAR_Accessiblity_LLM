@@ -1,0 +1,32 @@
+The following is a list of opportunities to improve the accessibility of Booking.com. Each item corresponds to an outlined area on the attached screenshot.
+
+Touch target
+[54,211][169,337]
+Consider making this clickable item larger.
+This item's width is 44dp. Consider making the width of this touch target 48dp or larger.
+
+Unexposed Text
+[0,698][1080,1342]
+Possible unexposed texts detected, including "Price for 1 night, 2 adults".
+This item may not expose its content to accessibility services.
+
+Unexposed Text
+[0,1345][1080,1930]
+Possible unexposed texts detected, including "***Ad Genius".
+This item may not expose its content to accessibility services.
+
+Unexposed Text
+[0,1933][1080,2400]
+Possible text detected: Ota VWard• 10 miles from downtown
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[0,1933][1080,2400]
+Possible text detected: Drice far 1 niaht 2 adute
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[0,351][360,477]
+Possible text detected: J↑
+Ensure this item's accessibility label includes its visible text.
+

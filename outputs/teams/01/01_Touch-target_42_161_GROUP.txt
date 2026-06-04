@@ -1,0 +1,12 @@
+Violation Type: Touch target
+SC: 2.5.5 Target Size (Enhanced) (Level AAA) - Risk: Medium
+Representative Instance Bounds: [42, 161, 131, 250]
+Number of Grouped Instances: 7
+All Grouped Bounds: [42, 161, 131, 250]; [613, 168, 794, 242]; [179, 279, 1038, 384]; [175, 437, 942, 545]; [974, 467, 1021, 514]; [87, 2185, 183, 2334]; [886, 2185, 1004, 2334]
+Unresolved Grouped Instances: 0
+Representative Key/Raw: com.microsoft.teams:id/avatarView
+Representative ID Occurrence in Log: 1
+Requirement: The size of the target for pointer inputs is at least 44 by 44 CSS pixels.
+Description:
+Consider making this clickable item larger.
+This item's size is 34dp x 34dp. Consider making this touch target 48dp wide and 48dp high or larger.

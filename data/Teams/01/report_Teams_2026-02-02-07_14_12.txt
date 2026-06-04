@@ -1,0 +1,87 @@
+The following is a list of opportunities to improve the accessibility of Teams. Each item corresponds to an outlined area on the attached screenshot.
+
+Text Scaling
+com.microsoft.teams:id/bb_bottom_bar_title
+This item's text size unit is dip.
+This text is small and may be difficult for some users to read. Consider using a larger size or specifying the text size in scaled pixels (sp).
+
+Text Scaling
+com.microsoft.teams:id/bb_bottom_bar_title
+This item's text size unit is dip.
+This text is small and may be difficult for some users to read. Consider using a larger size or specifying the text size in scaled pixels (sp).
+
+Text Scaling
+com.microsoft.teams:id/bb_bottom_bar_title
+This item's text size unit is dip.
+This text is small and may be difficult for some users to read. Consider using a larger size or specifying the text size in scaled pixels (sp).
+
+Text Scaling
+com.microsoft.teams:id/bb_bottom_bar_title
+This item's text size unit is dip.
+This text is small and may be difficult for some users to read. Consider using a larger size or specifying the text size in scaled pixels (sp).
+
+Touch target
+com.microsoft.teams:id/avatarView
+Consider making this clickable item larger.
+This item's size is 34dp x 34dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.microsoft.teams:id/meet_now_button
+Consider making this clickable item larger.
+This item's height is 28dp. Consider making the height of this touch target 48dp or larger.
+
+Image contrast
+com.microsoft.teams:id/imageView
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 2.97. This ratio is based on an estimated foreground color of #6264A7 and an estimated background color of #BDBDE6. Consider increasing this ratio to 3.00 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Item type label
+[304,2185][505,2334]
+This item's content description might contain unnecessary text.
+This item's content description, "Communities tab,2 of 4, not selected", contains the state "selected".
+
+Item type label
+[606,2185][744,2334]
+This item's content description might contain unnecessary text.
+This item's content description, "Calendar tab,3 of 4, not selected", contains the state "selected".
+
+Item type label
+[886,2185][1004,2334]
+This item's content description might contain unnecessary text.
+This item's content description, "Activity tab,4 of 4, not selected", contains the state "selected".
+
+Touch target
+com.microsoft.teams:id/action_bar_search_action
+Consider making this clickable item larger.
+This item's height is 40dp. Consider making the height of this touch target 48dp or larger. A TouchDelegate has been detected on one of this item's ancestors. This message can be ignored if the delegate is of sufficient size and handles touches for this item.
+
+Touch target
+com.microsoft.teams:id/textGroup
+Consider making this clickable item larger.
+This item's height is 41dp. Consider making the height of this touch target 48dp or larger. A TouchDelegate has been detected on one of this item's ancestors. This message can be ignored if the delegate is of sufficient size and handles touches for this item.
+
+Touch target
+com.microsoft.teams:id/cancelIcon
+Consider making this clickable item larger.
+This item's size is 18dp x 18dp. Consider making this touch target 48dp wide and 48dp high or larger. A TouchDelegate has been detected on one of this item's ancestors. This message can be ignored if the delegate is of sufficient size and handles touches for this item.
+
+Touch target
+[87,2185][183,2334]
+Consider making this clickable item larger.
+This item's width is 37dp. Consider making the width of this touch target 48dp or larger. A TouchDelegate has been detected on one of this item's ancestors. This message can be ignored if the delegate is of sufficient size and handles touches for this item. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+[886,2185][1004,2334]
+Consider making this clickable item larger.
+This item's width is 45dp. Consider making the width of this touch target 48dp or larger. A TouchDelegate has been detected on one of this item's ancestors. This message can be ignored if the delegate is of sufficient size and handles touches for this item. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Text Scaling
+com.microsoft.teams:id/toolbar
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+com.microsoft.teams:id/chat_item_container
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+

@@ -1,0 +1,63 @@
+The following is a list of opportunities to improve the accessibility of Booking.com. Each item corresponds to an outlined area on the attached screenshot.
+
+Clickable items
+[0,2251][1080,2400]
+Multiple clickable items share this location on the screen.
+This clickable item has the same on-screen location ([0,2251][1080,2400]) as 1 other item(s) with those properties. Conflicting element(s): View with bounds: [0,2251][1080,2400].
+
+Item label
+[42,670][537,1068]
+This item may not have a label readable by screen readers.
+
+Item label
+[542,670][1038,1068]
+This item may not have a label readable by screen readers.
+
+Item label
+[42,1073][370,1434]
+This item may not have a label readable by screen readers.
+
+Item label
+[375,1073][704,1434]
+This item may not have a label readable by screen readers.
+
+Touch target
+[838,143][954,269]
+Consider making this clickable item larger.
+This item's width is 44dp. Consider making the width of this touch target 48dp or larger.
+
+Item type label
+[933,321][1059,447]
+This item's content description might contain unnecessary text.
+This item's content description, "Review score of 8.0 out of 10 – click to show more reviews", contains the action "click".
+
+Touch target
+[42,1793][953,1862]
+Consider making this clickable item larger.
+This item's height is 26dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Item descriptions
+[158,174][806,237]
+Multiple items have the same description.
+This non-clickable item's speakable text: "Tokyu Stay Aoyama Premier" is identical to that of 1 other item(s).
+
+Unexposed Text
+[542,670][1038,1068]
+Possible text detected: 1OUSA
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[542,670][1038,1068]
+Possible text detected: HOTEL TOKYUSTAY
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[42,1614][1038,1740]
+Possible text detected: Rooms and guests
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[42,1614][1038,1740]
+Possible text detected: 1 room, 2 adults, 0 children
+Ensure this item's accessibility label includes its visible text.
+

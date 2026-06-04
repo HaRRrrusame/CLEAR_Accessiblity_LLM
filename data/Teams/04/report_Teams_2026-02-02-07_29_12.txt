@@ -1,0 +1,17 @@
+The following is a list of opportunities to improve the accessibility of Teams. Each item corresponds to an outlined area on the attached screenshot.
+
+Unexposed Text
+com.microsoft.teams:id/settings_notifications_layout
+Possible text detected: Record
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[42,884][1038,941]
+Possible text detected: O Turn off
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+com.microsoft.teams:id/settings_profile_layout
+Possible text detected: Collapse
+Ensure this item's accessibility label includes its visible text.
+

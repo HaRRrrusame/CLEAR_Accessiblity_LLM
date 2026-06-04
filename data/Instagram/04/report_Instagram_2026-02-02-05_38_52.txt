@@ -1,0 +1,7 @@
+The following is a list of opportunities to improve the accessibility of Instagram. Each item corresponds to an outlined area on the attached screenshot.
+
+Text contrast
+[126,328][255,377]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 4.12. This ratio is based on an estimated foreground color of #737373 and an estimated background color of #EFEFEF. Consider using colors that result in a contrast ratio greater than 4.50 for small text, or 3.00 for large text. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+

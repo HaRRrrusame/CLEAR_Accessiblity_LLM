@@ -1,0 +1,12 @@
+Violation Type: Touch target
+SC: 2.5.5 Target Size (Enhanced) (Level AAA) - Risk: Medium
+Representative Instance Bounds: [317, 1808, 763, 1903]
+Number of Grouped Instances: 5
+All Grouped Bounds: [317, 1808, 763, 1903]; [317, 1935, 763, 2030]; [158, 166, 807, 266]; [964, 337, 1027, 400]; [972, 1104, 1035, 1167]
+Unresolved Grouped Instances: 0
+Representative Key/Raw: com.microsoft.teams:id/invite_button
+Representative ID Occurrence in Log: 1
+Requirement: The size of the target for pointer inputs is at least 44 by 44 CSS pixels.
+Description:
+Consider making this clickable item larger.
+This item's height is 36dp. Consider making the height of this touch target 48dp or larger.

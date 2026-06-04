@@ -1,0 +1,1 @@
+The accessibility issue is that the item, likely a settings button, does not have a label that can be read by screen readers. This means users who rely on screen readers may not be able to identify or understand the purpose of this button.

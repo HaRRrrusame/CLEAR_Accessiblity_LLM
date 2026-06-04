@@ -1,0 +1,11 @@
+Violation Type: Touch target
+SC: N/A Platform Guidelines (Level Platform) - Risk: Low
+Representative Instance Bounds: [838, 143, 954, 269]
+Number of Grouped Instances: 2
+All Grouped Bounds: [838, 143, 954, 269]; [42, 1793, 953, 1862]
+Unresolved Grouped Instances: 0
+Representative Key/Raw: [838,143][954,269]
+Requirement: Android Material Design guidelines recommend a minimum touch target size of 48x48dp.
+Description:
+Consider making this clickable item larger.
+This item's width is 44dp. Consider making the width of this touch target 48dp or larger.

@@ -1,0 +1,21 @@
+The following is a list of opportunities to improve the accessibility of Booking.com. Each item corresponds to an outlined area on the attached screenshot.
+
+Item label
+[42,2151][1038,2185]
+This item may not have a label readable by screen readers.
+
+Touch target
+[838,143][954,269]
+Consider making this clickable item larger.
+This item's width is 44dp. Consider making the width of this touch target 48dp or larger.
+
+Item descriptions
+[53,924][1027,1051]
+Multiple items have the same description.
+This clickable item's speakable text: "Search" is identical to that of 1 other item(s).
+
+Unexposed Text
+[53,628][1027,765]
+Possible text detected: P Mon, Feb 02-Tue, Feb 03
+Ensure this item's accessibility label includes its visible text.
+

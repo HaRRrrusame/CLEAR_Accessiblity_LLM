@@ -1,0 +1,12 @@
+The following is a list of opportunities to improve the accessibility of Booking.com. Each item corresponds to an outlined area on the attached screenshot.
+
+Touch target
+[838,180][954,306]
+Consider making this clickable item larger.
+This item's width is 44dp. Consider making the width of this touch target 48dp or larger.
+
+Unexposed Text
+[32,179][443,305]
+Possible text detected: Welcome
+Ensure this item's accessibility label includes its visible text.
+

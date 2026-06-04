@@ -1,0 +1,61 @@
+The following is a list of opportunities to improve the accessibility of Wish. Each item corresponds to an outlined area on the attached screenshot.
+
+Item label
+com.contextlogic.wish:id/menu_setting_container
+This item may not have a label readable by screen readers.
+
+Image contrast
+com.contextlogic.wish:id/menu_fragment_row_image
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.72. This ratio is based on an estimated foreground color of #F1BE40 and an estimated background color of #FFFFFF. Consider increasing this ratio to 3.00 or greater.
+
+Image contrast
+com.contextlogic.wish:id/bottom_nav_dest_icon
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 2.31. This ratio is based on an estimated foreground color of #2FB7EC and an estimated background color of #FFFFFF. Consider increasing this ratio to 3.00 or greater.
+
+Item descriptions
+com.contextlogic.wish:id/menu_fragment_row_container
+Multiple items have the same description.
+This clickable item's speakable text: "Deals" is identical to that of 1 other item(s).
+
+Text contrast
+com.contextlogic.wish:id/profile_image_view_text
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.31. This ratio is based on an estimated foreground color of #2FB7EC and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 3.00 or greater.
+
+Text contrast
+com.contextlogic.wish:id/menu_fragment_row_text
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 3.51. This ratio is based on an estimated foreground color of #0090D9 and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be only partially visible within a scrollable container.
+
+Text contrast
+com.contextlogic.wish:id/bottom_nav_dest_text
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.31. This ratio is based on an estimated foreground color of #2FB7EC and an estimated background color of #FFFFFF. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Unsupported item type
+com.contextlogic.wish:id/drawer_activity_drawer_layout
+This item's type may not be supported.
+This item's type L1.a may not be resolvable by accessibility services. Consider using a type defined by the Android SDK.
+
+Text Scaling
+com.contextlogic.wish:id/bottom_nav_container
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Unexposed Text
+com.contextlogic.wish:id/menu_fragment_review_container
+Possible text detected: Snapshot
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+com.contextlogic.wish:id/menu_fragment_row_container
+Possible text detected: Turn off
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+com.contextlogic.wish:id/menu_fragment_row_container
+Possible text detected: Collapse
+Ensure this item's accessibility label includes its visible text.
+

@@ -1,0 +1,117 @@
+The following is a list of opportunities to improve the accessibility of Instagram. Each item corresponds to an outlined area on the attached screenshot.
+
+Touch target
+[571,1952][795,2064]
+Consider making this clickable item larger.
+This item's height is 43dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+[42,2075][943,2142]
+Consider making this clickable item larger.
+This item's height is 26dp. Consider making the height of this touch target 48dp or larger.
+
+Touch target
+com.instagram.android:id/like_button
+Consider making this clickable item larger.
+This item's size is 44dp x 44dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/like_count
+Consider making this clickable item larger.
+This item's size is 44dp x 24dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/comment_button
+Consider making this clickable item larger.
+This item's size is 44dp x 44dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/comment_count
+Consider making this clickable item larger.
+This item's size is 44dp x 24dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+[943,1561][1059,1677]
+Consider making this clickable item larger.
+This item's size is 44dp x 44dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/repost_count
+Consider making this clickable item larger.
+This item's size is 44dp x 24dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/direct_share_button
+Consider making this clickable item larger.
+This item's size is 44dp x 44dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/ufi_text_component
+Consider making this clickable item larger.
+This item's size is 44dp x 24dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/clips_ufi_more_button_component
+Consider making this clickable item larger.
+This item's size is 44dp x 44dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Touch target
+com.instagram.android:id/media_album_art_button
+Consider making this clickable item larger.
+This item's size is 30dp x 30dp. Consider making this touch target 48dp wide and 48dp high or larger.
+
+Image contrast
+com.instagram.android:id/action_bar_title_chevron
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.81. This ratio is based on an estimated foreground color of #193E44 and an estimated background color of #000000. Consider increasing this ratio to 3.00 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Item type label
+com.instagram.android:id/clips_video_container
+This item's content description might contain unnecessary text.
+This item's content description, "Reel by justizenn. Double tap to play or pause.", contains the action "tap".
+
+Touch target
+com.instagram.android:id/clips_author_profile_pic
+Consider making this clickable item larger.
+This item's size is 36dp x 36dp. Consider making this touch target 48dp wide and 48dp high or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+[137,1963][571,2014]
+Consider making this clickable item larger.
+This item's height is 19dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+com.instagram.android:id/clips_author_username
+Consider making this clickable item larger.
+This item's height is 19dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+[137,2022][560,2059]
+Consider making this clickable item larger.
+This item's height is 14dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+com.instagram.android:id/inline_follow_button
+Consider making this clickable item larger.
+This item's height is 29dp. Consider making the height of this touch target 48dp or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Touch target
+com.instagram.android:id/action_bar_title_chevron
+Consider making this clickable item larger.
+This item's size is 12dp x 12dp. Consider making this touch target 48dp wide and 48dp high or larger. A parent container may be handling touch events for this item. If selecting the larger container performs the same action as selecting this item, consider defining this item as not clickable. If a different action is performed, consider increasing the size of this item.
+
+Text Scaling
+com.instagram.android:id/comment_composer_text_view
+This TextView has a fixed height and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Unexposed Text
+com.instagram.android:id/clips_media_component
+Possible text detected: pov: getting lost in Tokyo:
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[42,2075][943,2142]
+Possible text detected: dance in the tghts T|
+Ensure this item's accessibility label includes its visible text.
+

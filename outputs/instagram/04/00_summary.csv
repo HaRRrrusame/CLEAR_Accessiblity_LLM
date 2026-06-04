@@ -1,0 +1,3 @@
+No,Mode,ErrorType,SC,RepresentativeBounds,GroupedInstanceCount,AllGroupedBounds,UnresolvedGroupedInstances,RepresentativeKey,RepresentativeIdOccurrenceInLog,Persona,LegalCase,OutputFile,JSONFile,ImageFile
+1,persona,Text contrast,1.4.3,"[126, 328, 255, 377]",1,"[126, 328, 255, 377]",0,"[126,328][255,377]",,Hiroshi (72),Accessible Canada Regulations (SOR/2021-241)[cite: 11],01_Text-contrast_group_narrative_126_328_Hiroshi.txt,01_Text-contrast_126_328_GROUP.txt,01_Text-contrast_group_crop_126_328.png
+2,nopersona,Text contrast,1.4.3,"[126, 328, 255, 377]",1,"[126, 328, 255, 377]",0,"[126,328][255,377]",,,,02_Text-contrast_nopersona_summary_126_328.txt,01_Text-contrast_126_328_GROUP.txt,01_Text-contrast_group_crop_126_328.png

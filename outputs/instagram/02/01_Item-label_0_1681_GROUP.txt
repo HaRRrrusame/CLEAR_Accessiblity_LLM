@@ -1,0 +1,12 @@
+Violation Type: Item label
+SC: 1.1.1 Non-text Content (Level A) - Risk: Critical
+Representative Instance Bounds: [0, 1681, 537, 2337]
+Number of Grouped Instances: 2
+All Grouped Bounds: [0, 1681, 537, 2337]; [ID:com.instagram.android:id/image_preview]
+Unresolved Grouped Instances: 1
+Representative Key/Raw: com.instagram.android:id/image_preview
+Representative ID Occurrence in Log: 1
+Requirement: All non-text content that is presented to the user has a text alternative that serves the equivalent purpose.
+Legal Statute: Ireland: S.I. No. 636 of 2023 (Accessibility Requirements of Products and Services)
+Description:
+This item may not have a label readable by screen readers.
