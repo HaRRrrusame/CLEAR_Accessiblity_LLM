@@ -1,1 +1,0 @@
-The text "9+ colors" has a contrast ratio of 4.03 against its background, which is below the recommended minimum of 4.50. This makes the text harder to read for some users. It's suggested to increase the contrast by adjusting the text or background color to improve accessibility.

@@ -1,1 +1,0 @@
-The text labeled "Search" has a contrast ratio of 2.94 between its white color (#FFFFFF) and the green background (#2EAA77). This is below the recommended minimum contrast ratio of 4.50 for accessibility. Increasing the contrast will make the text more readable for users with visual impairments.

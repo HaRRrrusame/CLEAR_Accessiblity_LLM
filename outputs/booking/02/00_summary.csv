@@ -1,3 +1,0 @@
-No,Mode,ErrorType,SC,RepresentativeBounds,GroupedInstanceCount,AllGroupedBounds,UnresolvedGroupedInstances,RepresentativeKey,RepresentativeIdOccurrenceInLog,Persona,LegalCase,OutputFile,JSONFile,ImageFile
-1,persona,Touch target,N/A,"[54, 211, 169, 337]",1,"[54, 211, 169, 337]",0,"[54,211][169,337]",,Zhang (70),,01_Touch-target_group_narrative_54_211_Zhang.txt,01_Touch-target_54_211_GROUP.txt,01_Touch-target_group_crop_54_211.png
-2,nopersona,Touch target,N/A,"[54, 211, 169, 337]",1,"[54, 211, 169, 337]",0,"[54,211][169,337]",,,,02_Touch-target_nopersona_summary_54_211.txt,01_Touch-target_54_211_GROUP.txt,01_Touch-target_group_crop_54_211.png

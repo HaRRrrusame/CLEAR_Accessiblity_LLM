@@ -1,1 +1,0 @@
-The "Start meeting" button is currently 36dp in height, which is smaller than the recommended minimum touch target size of 48dp. This may make it difficult for users to interact with the button, especially those with motor impairments. It is advised to increase the button's height to at least 48dp to improve accessibility.

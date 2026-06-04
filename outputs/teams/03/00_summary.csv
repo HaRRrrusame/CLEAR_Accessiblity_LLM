@@ -1,3 +1,0 @@
-No,Mode,ErrorType,SC,RepresentativeBounds,GroupedInstanceCount,AllGroupedBounds,UnresolvedGroupedInstances,RepresentativeKey,RepresentativeIdOccurrenceInLog,Persona,LegalCase,OutputFile,JSONFile,ImageFile
-1,persona,Touch target,2.5.5,"[396, 2200, 684, 2295]",1,"[396, 2200, 684, 2295]",0,"[396,2200][684,2295]",,Zhang (70),,01_Touch-target_group_narrative_396_2200_Zhang.txt,01_Touch-target_396_2200_GROUP.txt,01_Touch-target_group_crop_396_2200.png
-2,nopersona,Touch target,2.5.5,"[396, 2200, 684, 2295]",1,"[396, 2200, 684, 2295]",0,"[396,2200][684,2295]",,,,02_Touch-target_nopersona_summary_396_2200.txt,01_Touch-target_396_2200_GROUP.txt,01_Touch-target_group_crop_396_2200.png

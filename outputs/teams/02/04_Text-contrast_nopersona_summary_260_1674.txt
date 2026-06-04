@@ -1,1 +1,0 @@
-The text "Invite people to join you" has a low contrast ratio of 1.48 against its background color. This makes it difficult to read, especially for people with visual impairments. The contrast ratio should be increased to at least 3.00 to improve readability and accessibility.

@@ -1,1 +1,0 @@
-The "Add participants" button is currently 36dp in height, which is smaller than the recommended minimum touch target size of 48dp. To improve accessibility, consider increasing the height of this clickable item to at least 48dp.

@@ -1,1 +1,0 @@
-The text "Search on Wish" in the search bar has a low contrast ratio of 2.14, with a foreground color of #98ABB6 and a background color of #EFF4F6. This contrast is below the recommended minimum of 4.50, making it difficult to read for users with visual impairments. Increasing the contrast ratio is advised to improve accessibility.
